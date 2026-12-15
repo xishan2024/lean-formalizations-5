@@ -52,9 +52,7 @@ theorem qutrit_filtered_in_increments (n t : ℕ) (C : ℤ → ℝ) (s : ℤ) :
     show s+1-1=s by omega,show s+1+1=s+2 by omega]
   ring
 
-/-- The analytic tail is reduced to the adjacent exact-shell inequalities.
-At present these are explicit hypotheses, not a claimed proof of the tail
-increment lemma. -/
+/-- The analytic tail is reduced to the adjacent exact-shell inequalities. -/
 theorem qutrit_filtered_tail_of_contraction (n t s : ℕ)
     (ht : 225≤t) (hn : bridgeValid t n) (hs : s≤2*t) (hs' : 200*(2*t-s)<29*t)
     (hcontract : ∀ j, s-2≤j → j≤2*t →
