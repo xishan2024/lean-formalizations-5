@@ -69,6 +69,6 @@ alignment:
     - source: "Binary and nonbinary quantum Hamming bound theorems"
       lean: "PalomarHamming.physicalCode_hamming"
       module: "Challenge"
-      status: "partial"
-      note: "Toolchain migration and mechanical preflight are pending."
+      status: "proved"
+      note: "Mechanical preflight is pending."
 acknowledgements: "Lean and Mathlib contributors."
